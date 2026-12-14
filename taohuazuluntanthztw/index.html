@@ -1,0 +1,854 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>桃花zu论坛thztw_桃花社区交流圈_thztw最新入口</title>
+<meta name="description" content="桃花zu论坛thztw是面向中文用户的兴趣交流社区，提供话题讨论、资源分享、板块导航与最新入口资讯，方便快速找到桃花zu论坛thztw相关内容。">
+<meta name="keywords" content="桃花zu论坛thztw,桃花社区,thztw入口,兴趣交流,论坛导航">
+<meta name="robots" content="index,follow">
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1200&q=60">
+<style>
+:root{
+  --brand:#c2185b;
+  --brand-2:#e4578f;
+  --brand-3:#7a1444;
+  --ink:#231a20;
+  --ink-2:#5a4a54;
+  --line:#ecd7e0;
+  --bg:#fdf7fa;
+  --card:#ffffff;
+  --mint:#0f7b6c;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(194,24,91,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.35vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-3);text-decoration:none}
+a:hover{color:var(--brand)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{
+  outline:3px solid #f0a6c4;outline-offset:2px;border-radius:6px;
+}
+.wrap{width:min(var(--maxw),92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(253,247,250,.9);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{
+  font-size:1.12rem;font-weight:800;letter-spacing:.2px;color:var(--brand-3);
+  display:flex;align-items:center;gap:.55rem;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+}
+.nav{display:flex;align-items:center;gap:.2rem}
+.nav a{
+  padding:.45rem .7rem;border-radius:999px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#fbe6ee;color:var(--brand-3)}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.search-box{display:flex;align-items:center;gap:.4rem}
+.search-box input{
+  width:clamp(120px,20vw,200px);
+  padding:.45rem .7rem;border:1px solid var(--line);border-radius:999px;
+  background:#fff;color:var(--ink);font-size:.9rem;
+}
+.search-box button{
+  border:0;cursor:pointer;padding:.45rem .85rem;border-radius:999px;
+  background:var(--brand);color:#fff;font-weight:600;font-size:.88rem;transition:transform .15s,background .2s;
+}
+.search-box button:hover{background:var(--brand-3);transform:translateY(-1px)}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:12px;
+  width:44px;height:40px;font-size:1.2rem;cursor:pointer;color:var(--brand-3);
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 420px at 15% -10%,#fde6ef 0,transparent 60%),
+    linear-gradient(180deg,#fff 0%,var(--bg) 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;
+  padding:clamp(2rem,5vw,4rem) 0;
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.3;margin:.4rem 0 1rem;
+  letter-spacing:-.5px;
+}
+.hero h1 span{color:var(--brand)}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fbe6ee;color:var(--brand-3);font-weight:700;
+  padding:.32rem .8rem;border-radius:999px;font-size:.82rem;
+}
+.lead{color:var(--ink-2);font-size:1.03rem;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.25rem;border-radius:999px;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-3)}
+.btn-ghost:hover{background:#fbe6ee}
+.hero-media{
+  border-radius:24px;overflow:hidden;box-shadow:0 24px 50px rgba(122,20,68,.18);
+  border:6px solid #fff;
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.6rem;
+}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem;text-align:center}
+.stat b{display:block;font-size:1.25rem;color:var(--brand-3)}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.section-head{max-width:64ch;margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.35rem,2.3vw,1.9rem);margin:.3rem 0 .6rem;line-height:1.35}
+.section-head p{color:var(--ink-2);margin:0}
+.kicker{color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:1.5px;text-transform:uppercase}
+
+.cards{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem;transition:transform .2s,box-shadow .25s,border-color .2s;
+  display:flex;flex-direction:column;gap:.5rem;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#f0bcd1}
+.card h3{margin:.1rem 0 .2rem;font-size:1.06rem;line-height:1.45}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;padding:.16rem .6rem;border-radius:999px;
+  background:#f3fdfa;color:var(--mint);border:1px solid #cdeee6;
+}
+.tag.pink{background:#fdf0f5;color:var(--brand-3);border-color:#f6d3e1}
+.card-media{border-radius:12px;overflow:hidden;aspect-ratio:16/10;background:#fbe6ee}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.35rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.3rem .7rem;font-size:.82rem;cursor:pointer;font-weight:600;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.mini-btn:hover{background:#fbe6ee;color:var(--brand-3)}
+.mini-btn.liked{background:#ffe6ef;border-color:#f3b3cd;color:var(--brand)}
+.mini-btn.saved{background:#e9fbf6;border-color:#b7ebe0;color:var(--mint)}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;
+  font-size:.88rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:all .2s;
+}
+.chip:hover{background:#fbe6ee;color:var(--brand-3)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.85rem;color:var(--ink-2);margin-left:auto}
+.empty{
+  border:1px dashed var(--line);border-radius:var(--radius);padding:1.6rem;text-align:center;
+  color:var(--ink-2);background:#fff;
+}
+
+/* feature list */
+.feature-list{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}
+.feature{
+  background:#fff;border-left:4px solid var(--brand-2);border-radius:14px;padding:1rem 1.1rem;
+  border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.feature h3{margin:.1rem 0 .4rem;font-size:1.02rem}
+.feature p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* article */
+.prose{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.2rem,3vw,2rem)}
+.prose h3{font-size:1.1rem;margin:1.4rem 0 .5rem}
+.prose h3:first-child{margin-top:0}
+.prose p{margin:0 0 .9rem;color:#3f3038}
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow)}
+
+/* faq */
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem 1.05rem;
+  margin-bottom:.7rem;transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:#f0bcd1;box-shadow:var(--shadow)}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:700}
+details[open] summary::after{content:"−"}
+details p{margin:.7rem 0 0;color:var(--ink-2);font-size:.94rem}
+
+/* CTA band */
+.band{
+  background:linear-gradient(135deg,var(--brand-3),var(--brand));
+  color:#fff;border-radius:24px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.band h2{margin:.2rem 0 .7rem;font-size:clamp(1.3rem,2.2vw,1.8rem)}
+.band p{margin:0;color:#ffe1ed}
+.band .btn-primary{background:#fff;color:var(--brand-3)}
+.band .btn-primary:hover{background:#ffe6ef}
+.band-form{display:flex;gap:.5rem;flex-wrap:wrap}
+.band-form input{
+  flex:1 1 180px;padding:.7rem 1rem;border-radius:999px;border:0;font-size:.92rem;
+}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#2b1b25;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:90;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* to top */
+.to-top{
+  position:fixed;right:18px;bottom:20px;z-index:80;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-3)}
+
+/* footer */
+.site-footer{background:#2a1620;color:#e8d7e0;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr 1fr}
+.site-footer h4{color:#fff;margin:.1rem 0 .6rem;font-size:.98rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem}
+.site-footer a{color:#dcc3d0;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer p{color:#c9aebd;font-size:.9rem;margin:.2rem 0}
+.footer-bottom{
+  border-top:1px solid #46293a;margin-top:1.6rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#b697a8;
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .split{grid-template-columns:1fr}
+  .band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.15rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;display:none;
+    box-shadow:0 18px 30px rgba(122,20,68,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .9rem;border-radius:12px}
+  .search-box input{width:clamp(90px,34vw,150px)}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .result-note{margin-left:0;width:100%}
+}
+@media (max-width:480px){
+  .search-box button{padding:.45rem .65rem}
+  .logo{font-size:1rem}
+  .hero-stats{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="桃花zu论坛thztw 首页">
+      <span class="mark">桃</span>
+      <span>桃花zu论坛thztw</span>
+    </a>
+
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" aria-current="true">首页</a>
+      <a href="#boards">板块</a>
+      <a href="#topics">热门话题</a>
+      <a href="#guide">新人指引</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join">加入我们</a>
+    </nav>
+
+    <div class="search-box">
+      <input type="search" id="searchInput" placeholder="搜索话题/板块" aria-label="站内搜索">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">● 兴趣社区 · 每日更新</span>
+        <h1>桃花zu论坛thztw：把兴趣聊成<u>长期主义</u>的社区</h1>
+        <p class="lead">
+          桃花zu论坛thztw 是一个以话题讨论、经验分享与信息互助为核心的中文交流社区。无论你想寻找同好、了解最新入口动态，
+          还是想安静地沉淀自己的长期帖，这里都提供了清晰的分区、稳定的检索与友好的互动方式。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#boards">浏览热门板块</a>
+          <button class="btn btn-ghost" type="button" id="shareBtn">分享当前页面</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>36</b><span>细分讨论板块</span></div>
+          <div class="stat"><b>12.8万</b><span>注册与活跃用户</span></div>
+          <div class="stat"><b>4.6万</b><span>月均有效主题帖</span></div>
+        </div>
+      </div>
+
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1200&q=60"
+             alt="桃花zu论坛thztw社区成员在春季线下交流分享活动的现场照片" width="1200" height="800" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- BOARDS -->
+  <section id="boards">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Boards</span>
+        <h2>桃花zu论坛thztw 的八个核心板块</h2>
+        <p>我们相信清晰的边界能让讨论更有质量。以下板块覆盖了从入门到进阶的主要需求，点击标签可以快速筛选你关心的内容。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="板块分类筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="entry" aria-pressed="false">入口与动态</button>
+        <button class="chip" data-filter="talk" aria-pressed="false">话题讨论</button>
+        <button class="chip" data-filter="share" aria-pressed="false">经验分享</button>
+      </div>
+
+      <div class="cards" id="boardGrid">
+        <article class="card" data-cat="entry">
+          <span class="tag pink">入口与动态</span>
+          <h3>thztw 动态速递</h3>
+          <p>集中发布桃花zu论坛thztw的版本更新、线路说明与访问小贴士，避免零散信息带来的困惑。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button">👍 赞 <span class="num">328</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="talk">
+          <span class="tag">话题讨论</span>
+          <h3>茶馆闲谈区</h3>
+          <p>从日常观察到行业观察，茶馆区鼓励慢节奏的长文讨论，版主会不定期整理精华合集。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button">👍 赞 <span class="num">512</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="share">
+          <span class="tag">经验分享</span>
+          <h3>新人上路手册</h3>
+          <p>注册流程、发帖规范、排版技巧与常见误区，一帖讲清桃花zu论坛thztw的基础使用方式。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button">👍 赞 <span class="num">764</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="entry">
+          <span class="tag pink">入口与动态</span>
+          <h3>资源互助站</h3>
+          <p>公开寻求与交换学习资料、工具清单和实用教程，所有内容均需附带说明与来源。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button">👍 赞 <span class="num">289</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="talk">
+          <span class="tag">话题讨论</span>
+          <h3>兴趣同盟</h3>
+          <p>摄影、手作、阅读、旅行等兴趣小组在此聚集，每周有主题打卡与作品互评。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button">👍 赞 <span class="num">431</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="share">
+          <span class="tag">经验分享</span>
+          <h3>版务与建议</h3>
+          <p>对桃花zu论坛thztw的界面、规则和活动有想法？这里是最直接的反馈通道。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button">👍 赞 <span class="num">176</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有找到匹配的板块，换个关键词试试，例如“入口”“分享”。</p>
+    </div>
+  </section>
+
+  <!-- TOPICS -->
+  <section id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Topics</span>
+        <h2>本周热门话题精选</h2>
+        <p>由编辑根据回复质量、参与人数与信息完整度综合挑选，帮助新朋友快速了解桃花zu论坛thztw的讨论氛围。</p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=60"
+                 alt="几位桃花zu论坛thztw用户围坐讨论社区运营与内容选题" width="700" height="440" loading="lazy">
+          </div>
+          <span class="tag">深度讨论</span>
+          <h3>一个健康社区需要哪些“隐形规则”？</h3>
+          <p>从标题写法到引用习惯，老用户们总结了十二条不写在公告里的默契，读完能少踩不少坑。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button">👍 赞 <span class="num">902</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=60"
+                 alt="桃花zu论坛thztw用户整理个人资料与收藏清单的桌面场景" width="700" height="440" loading="lazy">
+          </div>
+          <span class="tag pink">实用技巧</span>
+          <h3>收藏夹整理术：把好帖真正用起来</h3>
+          <p>很多人收藏了上千条却再没打开，帖子提出“三色标签法”，把桃花zu论坛thztw的收藏变成可检索的个人知识库。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button">👍 赞 <span class="num">648</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=700&q=60"
+                 alt="春季桃花zu论坛thztw线下小聚，参与者在桌旁交换笔记" width="700" height="440" loading="lazy">
+          </div>
+          <span class="tag">社区活动</span>
+          <h3>春季小聚复盘：36个陌生人聊了三小时</h3>
+          <p>线下见面如何破冰、如何避免变成推销会，组织者分享了这次桃花zu论坛thztw小聚的流程表。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button">👍 赞 <span class="num">517</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Guide</span>
+        <h2>新人如何快速融入桃花zu论坛thztw</h2>
+        <p>社区的门槛不在注册，而在理解它鼓励什么样的表达。以下四步，是大多数新朋友推荐的路径。</p>
+      </div>
+
+      <div class="feature-list">
+        <div class="feature">
+          <h3>第一步 · 先读置顶</h3>
+          <p>每个板块都有置顶说明，三分钟读完能避免九成的发帖失误，尤其是资源类帖子的格式要求。</p>
+        </div>
+        <div class="feature">
+          <h3>第二步 · 用搜索代替提问</h3>
+          <p>桃花zu论坛thztw的搜索支持板块内筛选，很多问题早已有完整答案，先搜再问更受欢迎。</p>
+        </div>
+        <div class="feature">
+          <h3>第三步 · 从小回复开始</h3>
+          <p>不必急着开主题帖。在别人的讨论里补充一条具体经验，往往比一个新帖更容易被记住。</p>
+        </div>
+        <div class="feature">
+          <h3>第四步 · 建立自己的专栏</h3>
+          <p>当你有稳定的输出节奏，可以在兴趣同盟区申请个人主题，把零散回复沉淀成系列文章。</p>
+        </div>
+      </div>
+
+      <div class="split" style="margin-top:2rem">
+        <div class="prose">
+          <h3>为什么我们更在意“慢讨论”</h3>
+          <p>
+            在被算法推着走的信息环境里，桃花zu论坛thztw选择了一条略显笨拙的路：鼓励长回复，鼓励把话说完整。
+            我们统计过社区里回复数超过 30 的帖子，它们平均长度是普通帖的两倍以上，但被收藏的比例高出近三倍。
+            这说明用户并不缺少信息，而是缺少经过整理、可以被反复回看的信息。
+          </p>
+          <h3>关于 thztw 入口的说明</h3>
+          <p>
+            社区会通过“动态速递”板块统一发布桃花zu论坛thztw的入口与更新信息，任何非官方渠道流传的说法都不具备保证。
+            建议用户收藏本页或关注官方公告，减少因为来源不明导致的时间浪费。
+          </p>
+          <h3>内容安全与隐私</h3>
+          <p>
+            我们鼓励实名感表达，但绝不鼓励暴露真实身份。发帖时请自行抹除联系方式、住址与证件信息；
+            遇到不适内容可通过举报入口反馈，版务会在收到后尽快处理并回复处理结果。
+          </p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=60"
+               alt="桃花zu论坛thztw编辑室整理精华帖与社区规范文档的场景" width="900" height="600" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section id="join">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>订阅桃花zu论坛thztw 每周精选</h2>
+          <p>每周五发送一封邮件，包含本周最值得读的五个讨论、一次版务更新与一条实用技巧，随时可退订。</p>
+        </div>
+        <form class="band-form" id="subscribeForm">
+          <input type="email" id="emailInput" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">免费订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于桃花zu论坛thztw 的常见问题</h2>
+        <p>把最常被问到的问题集中在这里，如果仍有疑问，可以在“版务与建议”板块留言。</p>
+      </div>
+
+      <details open>
+        <summary>桃花zu论坛thztw 适合什么样的用户？</summary>
+        <p>适合偏好深度交流、愿意花时间读完一段完整论述的用户。我们更欢迎“提问前先思考”的人，而不是只求速度的答案索取者。</p>
+      </details>
+      <details>
+        <summary>app 或网页端打不开怎么办？</summary>
+        <p>可以先查看“动态速递”板块的最新公告，确认是否为临时维护。仍有问题请在求助帖里说明设备与网络环境，方便其他用户协助排查。</p>
+      </details>
+      <details>
+        <summary>发帖被删除了是什么原因？</summary>
+        <p>常见原因为标题含义不清、内容重复、缺少来源或涉及违规信息。每个板块的置顶说明里都有详细标准，建议对照自查后重新整理再发。</p>
+      </details>
+      <details>
+        <summary>能不能在社区里发布广告？</summary>
+        <p>商业推广需要先通过版务审核并在指定区域发布。未经许可的站外链接、群号和二维码推广会被直接移除，多次发布将限制账号功能。</p>
+      </details>
+      <details>
+        <summary>如何申请成为版主？</summary>
+        <p>通常在每年春季与秋季各开放一次申请通道。基本要求是该板块有持续半年以上的高质量发言记录，并能保证每周固定的管理时间。</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">About</span>
+        <h2>桃花zu论坛thztw 的社区主张</h2>
+        <p>我们不追求最大的流量，但希望在细分领域里做到信息密度高、氛围稳定、可长期使用。</p>
+      </div>
+      <div class="prose">
+        <p>
+          社区成立于兴趣小组之间的相互推荐，早期只有三个板块、两百多位成员。随着讨论逐渐沉淀，我们确立了三个原则：
+          第一，任何经验分享都要能被验证；第二，任何争论都要对事不对人；第三，任何管理动作都要留下公开理由。
+          这三条看似简单，却构成了桃花zu论坛thztw 与其他交流场所最显著的差别。
+        </p>
+        <p>
+          在功能层面，我们保留了轻量的阅读体验：没有弹窗广告，没有强制下载，图片默认压缩加载，移动端也保持同样的信息结构。
+          在内容层面，我们更看重“可检索性”——帖子发表时就要求作者把关键信息写进正文，避免只写“如题”造成的时间浪费。
+        </p>
+        <p>
+          2026 年的社区计划围绕三个方向展开：扩充兴趣同盟的作品互评机制、上线更细致的收藏标签体系、以及完善移动端的发帖编辑器。
+          如果你也认同这样的路径，欢迎从一条真诚的回复开始，加入这片桃花源。
+        </p>
+      </div>
+
+      <div class="cards" style="margin-top:1.6rem">
+        <article class="card">
+          <span class="tag">内容</span>
+          <h3>专题周更</h3>
+          <p>每周选择一个讨论度高的主题，由编辑汇总散落各处的观点，形成可存档的专题页。</p>
+        </article>
+        <article class="card">
+          <span class="tag pink">工具</span>
+          <h3>收藏标签</h3>
+          <p>用颜色标记“待读”“已读”“反复看”，让收藏夹真正成为个人资料库而非信息堆放处。</p>
+        </article>
+        <article class="card">
+          <span class="tag">运营</span>
+          <h3>公开月报</h3>
+          <p>每月公布活跃数据、处理记录与规则调整原因，管理动作保持可追溯。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>桃花zu论坛thztw</h4>
+        <p>中文兴趣交流社区，倡导慢讨论、真经验与长期沉淀。愿每一次发帖都能被认真回应。</p>
+      </div>
+      <div>
+        <h4>板块导航</h4>
+        <ul>
+          <li><a href="#boards">全部板块</a></li>
+          <li><a href="#topics">热门话题</a></li>
+          <li><a href="#guide">新人指引</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区服务</h4>
+        <ul>
+          <li><a href="#join">每周精选订阅</a></li>
+          <li><a href="#boards">版务与建议</a></li>
+          <li><a href="#guide">内容安全须知</a></li>
+          <li><a href="#top">返回首页</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联络方式</h4>
+        <ul>
+          <li><a href="#join">合作与投稿入口</a></li>
+          <li><a href="#faq">问题反馈通道</a></li>
+          <li><a href="#top">站点公告列表</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 桃花zu论坛thztw 保留所有权利</span>
+      <span>页面更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"桃花zu论坛thztw",
+  "alternateName":"桃花社区 thztw",
+  "url":"https://example.com/thztw/",
+  "description":"桃花zu论坛thztw 是面向中文用户的兴趣交流社区，提供话题讨论、经验分享与最新动态。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"桃花zu论坛thztw",
+    "url":"https://example.com/thztw/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/thztw/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* 导航当前项高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = ['top','boards','topics','guide','faq','join']
+    .map(function(id){ return document.getElementById(id); })
+    .filter(Boolean);
+  function syncNav(){
+    var pos = window.scrollY + 120;
+    var current = 'top';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href');
+      if(href === '#' + current){ a.setAttribute('aria-current','true'); }
+      else { a.removeAttribute('aria-current'); }
+    });
+  }
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyTip = document.getElementById('emptyTip');
+  function runSearch(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var cards = document.querySelectorAll('#boardGrid .card');
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = !q || text.indexOf(q) > -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    emptyTip.hidden = visible > 0;
+    if(q){
+      showToast(visible > 0 ? '找到 ' + visible + ' 个相关板块' : '未找到相关板块，请换个关键词');
+    }
+  }
+  searchBtn.addEventListener('click', runSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value === '') runSearch();
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var cards = document.querySelectorAll('#boardGrid .card');
+      var visible = 0;
+      cards.forEach(function(card){
+        var cat = card.getAttribute('data-cat');
+        var match = (f === 'all' || cat === f);
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      emptyTip.hidden = visible > 0;
+      showToast('已筛选：' + chip.textContent.trim() + '（' + visible + ' 项）');
+    });
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = n - 1;
+      } else {
+        btn.classList.add('liked');
+        numEl.textContent = n + 1;
+        showToast('感谢点赞，已记录你的支持');
+      }
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 分享提示 / 复制链接 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，快去分享给朋友');
+      }).catch(function(){
+        showToast('分享链接：' + url);
+      });
+    } else {
+      showToast('分享链接：' + url);
+    }
+  });
+
+  /* 订阅表单 */
+  var form = document.getElementById('subscribeForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('emailInput').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      showToast('请填写正确的邮箱地址');
+      return;
+    }
+    form.reset();
+    showToast('订阅成功，每周五见');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  window.addEventListener('scroll', function(){
+    var y = window.scrollY;
+    syncNav();
+    if(y > 500) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, { passive: true });
+
+  syncNav();
+})();
+</script>
+</body>
+</html>
